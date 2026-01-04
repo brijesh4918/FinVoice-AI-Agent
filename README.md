@@ -73,7 +73,7 @@ pip install websockets python-dotenv requests
 🚀 Getting Started
 	1.	Clone the repo
 
-git clone https://github.com/yourusername/finvoice-ai.git
+git clone https://github.com/brijesh4918/FinVoice-AI-Agent.git
 cd finvoice-ai
 
 
